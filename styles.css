@@ -559,37 +559,14 @@ footer img {
   transform: translateX(-50%) translateY(-5px);
 }
 
-.drag-hint {
-  position: absolute;
-  bottom: 20px;
-  left: 90%;
-  transform: translateX(-50%);
-  background: rgba(0, 0, 0, 0.6);
-  padding: 10px 20px;
-  border-radius: 30px;
-  color: #fff;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 1rem;
-  z-index: 10;
-  cursor: default;
-  animation: pulseHint 2s infinite;
+.swiper-button-next,
+.swiper-button-prev {
+  color: #ffc107; /* color amarillo como tu botón */
+  width: 40px;
+  height: 40px;
 }
 
-.drag-hint i {
-  font-size: 1.5rem;
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 24px;
 }
-
-/* Animación personalizada de movimiento lateral */
-@keyframes pulseHint {
-  0%,
-  100% {
-    transform: translate(-50%, 0);
-  }
-  50% {
-    transform: translate(-50%, -5px);
-  }
-}
-
-

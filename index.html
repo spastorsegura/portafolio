@@ -212,12 +212,6 @@
         <p>Selección de mis trabajos en diseño web e ilustración digital.</p>
       </div>
 
-      <!-- Overlay de arrastre -->
-      <div id="drag-hint" class="drag-hint animate__animated animate__fadeInUp">
-        <i class="bi bi-hand-index-thumb"></i>
-        <span>Arrastra para ver más</span>
-      </div>
-
       <!-- Slider -->
       <div class="movies container-sw">
         <div class="swiper mySwiper">
@@ -243,6 +237,11 @@
               <h2><span>05. </span>Fotografiando al Perú</h2>
             </div>
           </div>
+          <!-- Botones de navegación -->
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+          <!-- Paginación opcional -->
+          <div class="swiper-pagination"></div>
         </div>
       </div>
     </section>
@@ -421,6 +420,14 @@
           slideShadows: true,
         },
         loop: true,
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
       });
     </script>
     <script src="app.js"></script>
@@ -457,9 +464,7 @@
     </script>
 
     <script>
-      document.addEventListener("DOMContentLoaded", () => {
-       
-      });
+      document.addEventListener("DOMContentLoaded", () => {});
     </script>
   </body>
 </html>
